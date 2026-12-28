@@ -96,7 +96,12 @@ export default function Hero3D() {
 
         <SculpturalForm />
 
-        <Environment preset="studio" />
+        <Environment resolution={256}>
+  <mesh position={[0, 4, 0]}>
+    <sphereGeometry args={[100, 32, 32]} />
+    <meshBasicMaterial color="#fff4e4" side={THREE.BackSide} />
+  </mesh>
+</Environment>
       </Canvas>
     </div>
   );
