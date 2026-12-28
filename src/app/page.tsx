@@ -119,7 +119,7 @@ export default function Home() {
         y: 0,
         duration: 0.65,
         ease: "power2.out",
-      }
+      },
     );
   }, [activeService]);
 
@@ -138,31 +138,31 @@ export default function Home() {
           ".hero-image",
           { scale: 1.12, autoAlpha: 0.7 },
           { scale: 1, autoAlpha: 1, duration: 2.2, ease: "power2.out" },
-          0
+          0,
         )
         .fromTo(
           ".hero-eyebrow",
           { autoAlpha: 0, y: 20 },
           { autoAlpha: 1, y: 0, duration: 0.8 },
-          0.35
+          0.35,
         )
         .fromTo(
           ".hero-title",
           { autoAlpha: 0, y: 45 },
           { autoAlpha: 1, y: 0, duration: 1.1 },
-          0.55
+          0.55,
         )
         .fromTo(
           ".hero-copy",
           { autoAlpha: 0, y: 25 },
           { autoAlpha: 1, y: 0, duration: 0.8 },
-          1
+          1,
         )
         .fromTo(
           ".hero-actions",
           { autoAlpha: 0, y: 20 },
           { autoAlpha: 1, y: 0, duration: 0.8 },
-          1.2
+          1.2,
         );
 
       gsap.to(".hero-image", {
@@ -189,7 +189,7 @@ export default function Home() {
               start: "top 88%",
               once: true,
             },
-          }
+          },
         );
       });
 
@@ -207,7 +207,7 @@ export default function Home() {
               start: "top 85%",
               once: true,
             },
-          }
+          },
         );
       });
     });
@@ -288,7 +288,10 @@ Please let me know your availability.`;
         </div>
 
         {menuOpen && (
-          <div id="mobile-navigation" className="absolute left-0 top-full w-full bg-[#29221e] px-8 py-8 lg:hidden">
+          <div
+            id="mobile-navigation"
+            className="absolute left-0 top-full w-full bg-[#29221e] px-8 py-8 lg:hidden"
+          >
             {[
               ["The Atelier", "#atelier"],
               ["Services", "#services"],
@@ -409,7 +412,7 @@ Please let me know your availability.`;
           </div>
 
           <div className="relative">
-            <div className="relative h-[190px] overflow-hidden md:h-[210px]">
+            <div className="relative h-[420px] overflow-hidden md:h-[600px]">
               <Image
                 src="/images/salon-interior.jpg"
                 alt="Elegant salon interior"
@@ -480,7 +483,7 @@ Please let me know your availability.`;
               ref={servicePanelRef}
               className="overflow-hidden border border-white/10 bg-[#332a25]"
             >
-              <div className="relative h-[190px] overflow-hidden md:h-[210px]">
+              <div className="relative h-[420px] overflow-hidden md:h-[600px]">
                 <Image
                   key={services[activeService].image}
                   src={services[activeService].image}
@@ -510,7 +513,9 @@ Please let me know your availability.`;
 
                 <a
                   href="#booking"
-                  onClick={() => setBookingService(services[activeService].name)}
+                  onClick={() =>
+                    setBookingService(services[activeService].name)
+                  }
                   className="mt-5 inline-flex items-center gap-4 text-[10px] tracking-[0.2em] text-[#e8d7bf]"
                 >
                   EXPLORE THIS EXPERIENCE <ArrowRight size={14} />
@@ -803,7 +808,9 @@ Please let me know your availability.`;
                   defaultValue=""
                   className="w-full border-b border-white/25 bg-[#29221e] py-3 text-sm text-white outline-none focus:border-[#c4a77d]"
                 >
-                  <option value="" disabled>Select a preferred time</option>
+                  <option value="" disabled>
+                    Select a preferred time
+                  </option>
                   <option value="10:00 AM">10:00 AM</option>
                   <option value="11:00 AM">11:00 AM</option>
                   <option value="12:00 PM">12:00 PM</option>
@@ -858,33 +865,3 @@ Please let me know your availability.`;
     </main>
   );
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
