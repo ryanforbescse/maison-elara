@@ -1,6 +1,7 @@
 ﻿"use client";
 
 import Image from "next/image";
+import WorkGallery from "@/components/WorkGallery";
 import dynamic from "next/dynamic";
 import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
@@ -257,6 +258,7 @@ Please let me know your availability.`;
               ["THE ATELIER", "#atelier"],
               ["SERVICES", "#services"],
               ["TRANSFORMATION", "#transformation"],
+              ["OUR WORK", "#our-work"],
               ["OUR ARTISTS", "#artists"],
             ].map(([label, href]) => (
               <a
@@ -296,6 +298,7 @@ Please let me know your availability.`;
               ["The Atelier", "#atelier"],
               ["Services", "#services"],
               ["Transformation", "#transformation"],
+              ["Our Work", "#our-work"],
               ["Our Artists", "#artists"],
               ["Book Appointment", "#booking"],
             ].map(([label, href]) => (
@@ -599,7 +602,7 @@ Please let me know your availability.`;
           </p>
         </div>
       </section>
-
+      <WorkGallery />
       {/* SALON EXPERIENCE */}
       <section className="bg-[#f3eee6]">
         <div className="grid md:grid-cols-2">
